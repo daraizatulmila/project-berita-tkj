@@ -9,7 +9,6 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        // Gunakan updateOrCreate agar tidak error duplikat
         User::updateOrCreate(
             ['email' => 'daraizatul@gmail.com'],
             [
