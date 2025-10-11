@@ -43,7 +43,7 @@ export default function HeaderDashboard() {
         <span className="text-gray-600">Welcome, Admin</span>
         <button
           onClick={handleLogout}
-          className="px-4 py-2 rounded bg-blue-200 text-white hover:bg-blue-400 transition-colors duration-200 font-medium"
+          className="px-4 py-2 rounded bg-blue-400 text-white hover:bg-blue-400 transition-colors duration-200 font-medium"
         >
           Logout
         </button>

@@ -4,33 +4,33 @@ import Sidebar from "../dashboard/Sidebar";
 import HeaderDashboard from "../dashboard/HeaderDashboard";
 import NewsForm from "../dashboard/NewsForm";
 import NewsList from "../dashboard/NewsList";
-import { deleteNewsData, getNewsData, uploadNews } from "../../../app/service/newsService";
+import { deleteNewsData, getNewsData } from "../../../app/service/newsService";
 
 export default function AdminDashboard() {
   const [news, setNews] = useState([]);
   const [activeMenu, setActiveMenu] = useState("create");
 
-   const fetchNews = async () => {
-      try {
-        const data = await getNewsData();
-        setNews(data);
-      } catch (error) {
-        console.error(error);
-      }
-    };
+  const fetchNews = async () => {
+    try {
+      const data = await getNewsData();
+      setNews(data);
+    } catch (error) {
+      console.error(error);
+    }
+  };
 
   useEffect(() => {
     fetchNews();
   }, []);
 
   const deleteNews = useCallback(async (id) => {
-   try {
-    await deleteNewsData(id);
-    toast.success("Berita berhasil dihapus");
-    fetchNews();
-   } catch (error) {
-    
-   }
+    try {
+      await deleteNewsData(id);
+      toast.success("Berita berhasil dihapus");
+      fetchNews();
+    } catch (error) {
+      console.error(error);
+    }
   }, []);
 
   return (
@@ -58,9 +58,10 @@ export default function AdminDashboard() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            {/* Ubah grid agar form memenuhi seluruh lebar */}
+            <div className="grid grid-cols-1 gap-6">
               {activeMenu === "create" && (
-                <div className="lg:col-span-2">
+                <div className="col-span-1">
                   <div className="bg-white rounded-xl shadow-md border border-gray-200 p-8">
                     <NewsForm onSuccess={fetchNews} />
                   </div>
@@ -68,25 +69,8 @@ export default function AdminDashboard() {
               )}
 
               {activeMenu === "list" && (
-                <div className="lg:col-span-3">
+                <div className="col-span-1">
                   <NewsList news={news} onDelete={deleteNews} />
-                </div>
-              )}
-
-              {activeMenu === "create" && (
-                <div className="lg:col-span-1">
-                  <div className="bg-orange-50 border border-orange-200 rounded-xl p-6">
-                    <h3 className="font-semibold text-orange-800 mb-3">
-                      💡 Tips Menulis Berita
-                    </h3>
-                    <ul className="space-y-2 text-sm text-orange-700">
-                      <li>• Gunakan judul yang menarik perhatian</li>
-                      <li>• Pastikan konten informatif dan mudah dipahami</li>
-                      <li>• Gunakan gambar berkualitas tinggi</li>
-                      <li>• Periksa ejaan dan tata bahasa</li>
-                      <li>• Maksimal ukuran gambar 2MB</li>
-                    </ul>
-                  </div>
                 </div>
               )}
             </div>

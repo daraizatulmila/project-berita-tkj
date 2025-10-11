@@ -126,7 +126,7 @@ export default function NewsList({ news, onDelete }) {
                     </button>
                     <button
                       onClick={() => handleDelete(item.id)}
-                      className="px-3 py-1 ml-2 text-sm rounded bg-red-500 text-white hover:bg-red-600 transition-colors"
+                      className="px-3 py-1 ml-2 text-sm rounded bg-blue-300 text-white hover:bg-blue-400 transition-colors"
                     >
                       Delete
                     </button>

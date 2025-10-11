@@ -85,7 +85,7 @@ export default function NewsForm({onSuccess }) {
           placeholder="Masukkan judul berita"
           value={title}
           onChange={(e) => setTitle(e.target.value)}
-          className="w-full border rounded-lg p-3 border-gray-300 focus:outline-none transition-all duration-200 ease-in-out focus:ring-1 focus:ring-orange-500 focus:border-orange-500"
+          className="w-full border rounded-lg p-3 border-gray-300 focus:outline-none transition-all duration-200 ease-in-out focus:ring-1 focus:ring-blue-600 focus:border-blue-400"
           disabled={isLoading}
         />
       </div>
@@ -98,7 +98,7 @@ export default function NewsForm({onSuccess }) {
           placeholder="Masukkan konten berita"
           value={content}
           onChange={(e) => setContent(e.target.value)}
-          className="w-full border rounded-lg p-3 resize-none border-gray-300 focus:ring-1 focus:outline-none transition-all duration-200 ease-in-out focus:ring-orange-500 focus:border-orange-500 h-32"
+          className="w-full border rounded-lg p-3 resize-none border-gray-300 focus:ring-1 focus:outline-none transition-all duration-200 ease-in-out focus:ring-blue-400 focus:border-blue-500 h-32"
           disabled={isLoading}
         />
       </div>
@@ -134,7 +134,7 @@ export default function NewsForm({onSuccess }) {
       <button
         type="submit"
         disabled={isLoading}
-        className="w-full bg-orange-500 text-white p-3 rounded-lg hover:bg-orange-600 disabled:bg-orange-300 disabled:cursor-not-allowed transition-colors font-medium"
+        className="w-full bg-blue-600 text-white p-3 rounded-lg hover:bg-blue-300 disabled:bg-blue-300 disabled:cursor-not-allowed transition-colors font-medium"
       >
         {isLoading ? "Menyimpan..." : "Save"}
       </button>

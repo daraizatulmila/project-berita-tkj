@@ -107,7 +107,7 @@ export default function NewsEditForm({ newsData, onSuccess, onCancel }) {
             placeholder="Masukkan judul berita"
             value={title}
             onChange={(e) => setTitle(e.target.value)}
-            className="w-full border rounded-lg p-3 border-gray-300 focus:outline-none transition-all duration-200 ease-in-out focus:ring-1 focus:ring-orange-500 focus:border-orange-500"
+            className="w-full border rounded-lg p-3 border-gray-300 focus:outline-none transition-all duration-200 ease-in-out focus:ring-1 focus:ring-orange-500 focus:border-orange-400"
             disabled={isLoading}
           />
         </div>
@@ -120,7 +120,7 @@ export default function NewsEditForm({ newsData, onSuccess, onCancel }) {
             placeholder="Masukkan konten berita"
             value={content}
             onChange={(e) => setContent(e.target.value)}
-            className="w-full border rounded-lg p-3 resize-none border-gray-300 focus:ring-1 focus:outline-none transition-all duration-200 ease-in-out focus:ring-orange-500 focus:border-orange-500 h-32"
+            className="w-full border rounded-lg p-3 resize-none border-gray-300 focus:ring-1 focus:outline-none transition-all duration-200 ease-in-out focus:ring-orange-500 focus:border-orange-400 h-32"
             disabled={isLoading}
           />
         </div>

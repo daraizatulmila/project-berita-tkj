@@ -2,25 +2,21 @@
 
 namespace Database\Seeders;
 
-use App\Models\User;
-// use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use App\Models\User;
 
 class DatabaseSeeder extends Seeder
 {
-    /**
-     * Seed the application's database.
-     */
     public function run(): void
     {
-        // User::factory(10)->create();
-
-       // User default untuk testing login
-    User::create([
-        'name' => 'Admin',
-        'email' => 'daraizatul@gmail.com',
-        'password' => bcrypt('dara280108'),
-        'role' => 'admin'
-        ]);
+        // Gunakan updateOrCreate agar tidak error duplikat
+        User::updateOrCreate(
+            ['email' => 'daraizatul@gmail.com'],
+            [
+                'name' => 'Admin',
+                'password' => bcrypt('dara280108'),
+                'role' => 'admin',
+            ]
+        );
     }
 }

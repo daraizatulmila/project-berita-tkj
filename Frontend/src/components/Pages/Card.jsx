@@ -56,57 +56,58 @@ export default function Card() {
   );
 
   return (
-    <section className="max-w-7xl mx-auto py-12 px-4">
-      <div className="mb-8">
-        <h1 className="text-2xl md:text-3xl font-bold text-gray-900">
-          Artikel
-        </h1>
-        <div className="w-24 h-1 bg-blue-400 mt-2 rounded-full"></div>
-      </div>
+    <section className="max-w-7xl mx-auto py-12 px-4 bg-blue-200 min-h-screen">
+  <div className="mb-8">
+    <h1 className="text-2xl md:text-3xl font-bold text-gray-900">
+      Artikel
+    </h1>
+    <div className="w-24 h-1 bg-blue-400 mt-2 rounded-full"></div>
+  </div>
 
-      {loading ? (
-        <SkeletonLoader />
-      ) : (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {berita.map((item, index) => (
-            <div
-              onClick={() => handleCardClick(item.id)}
-              key={item.id}
-              className="bg-blue-200 rounded-lg shadow-md overflow-hidden transform transition-all duration-300 hover:-translate-y-2 hover:shadow-xl cursor-pointer group"
-            >
-              <div className="overflow-hidden">
-                <img
-                  src={getImageUrl(item.gambar)}
-                  alt={item.judul}
-                  className="w-full h-52 object-cover transition-transform duration-300 group-hover:scale-105"
-                  onError={(e) => {
-                    e.target.src = "/placeholder-image.jpg";
-                  }}
-                />
-              </div>
-              <div className="p-6">
-                <h2 className="text-gray-900 text-lg font-semibold leading-tight line-clamp-2 mb-2 group-hover:text-orange-500 transition-colors">
-                  {item.judul}
-                </h2>
-                <p className="text-gray-400 text-sm mb-3">
-                  {formatDate(item.created_at)}
-                </p>
-                <p className="text-gray-600 text-sm leading-relaxed line-clamp-3">
-                  {item.deskripsi}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
-      )}
-
-      {!loading && berita.length === 0 && (
-        <div className="text-center py-12">
-          <div className="text-gray-500 text-lg">
-            Tidak ada artikel tersedia
+  {loading ? (
+    <SkeletonLoader />
+  ) : (
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      {berita.map((item) => (
+        <div
+          onClick={() => handleCardClick(item.id)}
+          key={item.id}
+          className="bg-white rounded-lg shadow-md overflow-hidden transform transition-all duration-300 hover:-translate-y-2 hover:shadow-xl cursor-pointer group"
+        >
+          <div className="overflow-hidden">
+            <img
+              src={getImageUrl(item.gambar)}
+              alt={item.judul}
+              className="w-full h-52 object-cover transition-transform duration-300 group-hover:scale-105"
+              onError={(e) => {
+                e.target.src = "/placeholder-image.jpg";
+              }}
+            />
+          </div>
+          <div className="p-6">
+            <h2 className="text-gray-900 text-lg font-semibold leading-tight line-clamp-2 mb-2 group-hover:text-orange-500 transition-colors">
+              {item.judul}
+            </h2>
+            <p className="text-gray-400 text-sm mb-3">
+              {formatDate(item.created_at)}
+            </p>
+            <p className="text-gray-600 text-sm leading-relaxed line-clamp-3">
+              {item.deskripsi}
+            </p>
           </div>
         </div>
-      )}
-    </section>
+      ))}
+    </div>
+  )}
+
+  {!loading && berita.length === 0 && (
+    <div className="text-center py-12">
+      <div className="text-gray-500 text-lg">
+        Tidak ada artikel tersedia
+      </div>
+    </div>
+  )}
+</section>
+
   );
 }

@@ -36,7 +36,7 @@ export default function Sidebar({ activeMenu, setActiveMenu }) {
               className={`flex items-start gap-3 w-full p-3 rounded-xl text-left ${
                 isActive
                   ? "bg-blue-400 text-white"
-                  : "text-gray-700 hover:bg-blue-50 hover:text-blue-300 border border-transparent hover:border-orange-200"
+                  : "text-gray-700 hover:bg-blue-50 hover:text-blue-300 border border-transparent hover:border-blue-200"
               }`}
             >
               <Icon
@@ -62,7 +62,7 @@ export default function Sidebar({ activeMenu, setActiveMenu }) {
       {/* Footer Sidebar */}
       <div className="p-4 border-t border-gray-200">
         <div className="text-xs text-gray-500 text-center">
-          © 2024 DKV Admin
+          © 2024 TKJ Admin
         </div>
       </div>
     </aside>
