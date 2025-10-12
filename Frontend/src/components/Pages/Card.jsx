@@ -85,7 +85,7 @@ export default function Card() {
             />
           </div>
           <div className="p-6">
-            <h2 className="text-gray-900 text-lg font-semibold leading-tight line-clamp-2 mb-2 group-hover:text-orange-500 transition-colors">
+            <h2 className="text-gray-900 text-lg font-semibold leading-tight line-clamp-2 mb-2 group-hover:text-blue-500 transition-colors">
               {item.judul}
             </h2>
             <p className="text-gray-400 text-sm mb-3">
