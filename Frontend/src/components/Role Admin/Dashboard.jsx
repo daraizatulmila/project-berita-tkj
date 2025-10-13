@@ -51,7 +51,7 @@ export default function AdminDashboard() {
               <h1 className="text-xl font-bold text-gray-800">
                 {activeMenu === "create" ? "Create Berita" : "List Berita"}
               </h1>
-              <p className="text-orange-600 mt-1">
+              <p className="text-blue-600 mt-1">
                 {activeMenu === "create"
                   ? "Tambah berita baru untuk ditampilkan di website"
                   : "Kelola semua berita yang telah dibuat"}

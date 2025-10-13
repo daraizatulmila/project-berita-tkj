@@ -92,7 +92,7 @@ export default function BeritaDetail() {
           </div>
           <Link
             to="/"
-            className="inline-block bg-orange-500 text-white px-6 py-2 rounded-lg hover:bg-orange-600 transition-colors"
+            className="inline-block bg-blue-400 text-white px-6 py-2 rounded-lg hover:bg-orange-600 transition-colors"
           >
             Kembali ke Berita
           </Link>
@@ -145,7 +145,7 @@ export default function BeritaDetail() {
           <footer className="mt-8 pt-6 border-t border-gray-200">
             <Link
               to="/"
-              className="inline-flex items-center text-orange-500 hover:text-orange-600 font-medium transition-colors"
+              className="inline-flex items-center text-blue-400 hover:text-blue-600 font-medium transition-colors"
             >
               <svg
                 className="w-4 h-4 mr-2"

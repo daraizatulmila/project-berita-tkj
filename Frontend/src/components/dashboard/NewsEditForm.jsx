@@ -107,7 +107,7 @@ export default function NewsEditForm({ newsData, onSuccess, onCancel }) {
             placeholder="Masukkan judul berita"
             value={title}
             onChange={(e) => setTitle(e.target.value)}
-            className="w-full border rounded-lg p-3 border-gray-300 focus:outline-none transition-all duration-200 ease-in-out focus:ring-1 focus:ring-orange-500 focus:border-orange-400"
+            className="w-full border rounded-lg p-3 border-gray-300 focus:outline-none transition-all duration-200 ease-in-out focus:ring-1 focus:ring-blue-500 focus:border-blue-400"
             disabled={isLoading}
           />
         </div>
@@ -120,7 +120,7 @@ export default function NewsEditForm({ newsData, onSuccess, onCancel }) {
             placeholder="Masukkan konten berita"
             value={content}
             onChange={(e) => setContent(e.target.value)}
-            className="w-full border rounded-lg p-3 resize-none border-gray-300 focus:ring-1 focus:outline-none transition-all duration-200 ease-in-out focus:ring-orange-500 focus:border-orange-400 h-32"
+            className="w-full border rounded-lg p-3 resize-none border-gray-300 focus:ring-1 focus:outline-none transition-all duration-200 ease-in-out focus:ring-blue-500 focus:border-blue-400 h-32"
             disabled={isLoading}
           />
         </div>
@@ -168,7 +168,7 @@ export default function NewsEditForm({ newsData, onSuccess, onCancel }) {
         <button
           type="submit"
           disabled={isLoading}
-          className="flex-1 bg-orange-500 text-white p-3 rounded-lg hover:bg-orange-600 disabled:bg-orange-300 disabled:cursor-not-allowed transition-colors font-medium"
+          className="flex-1 bg-blue-500 text-white p-3 rounded-lg hover:bg-blue-500 disabled:bg-blue-300 disabled:cursor-not-allowed transition-colors font-medium"
         >
           {isLoading ? "Menyimpan..." : "Update"}
         </button>

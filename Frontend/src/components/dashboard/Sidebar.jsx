@@ -19,7 +19,7 @@ export default function Sidebar({ activeMenu, setActiveMenu }) {
   return (
     <aside className="w-64 h-screen bg-white shadow-lg border-r border-gray-200 flex flex-col">
       <div className="p-6 border-b border-gray-200">
-        <h2 className="text-2xl font-bold text-blue-400 mb-1">Admin Panel</h2>
+        <h2 className="text-2xl font-bold text-blue-600 mb-1">Admin Panel</h2>
         <p className="text-sm text-gray-500">Dashboard Management</p>
       </div>
 
@@ -36,7 +36,7 @@ export default function Sidebar({ activeMenu, setActiveMenu }) {
               className={`flex items-start gap-3 w-full p-3 rounded-xl text-left ${
                 isActive
                   ? "bg-blue-400 text-white"
-                  : "text-gray-700 hover:bg-blue-50 hover:text-blue-300 border border-transparent hover:border-blue-200"
+                  : "text-gray-700 hover:bg-blue-50 hover:text-blue-300 border border-transparent hover:border-blue-400"
               }`}
             >
               <Icon
@@ -48,7 +48,7 @@ export default function Sidebar({ activeMenu, setActiveMenu }) {
                 <div className="font-medium text-sm">{item.label}</div>
                 <div
                   className={`text-xs mt-0.5 ${
-                    isActive ? "text-blue-300" : "text-gray-500"
+                    isActive ? "text-blue-400" : "text-gray-500"
                   }`}
                 >
                   {/* {item.description} */}
